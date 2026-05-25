@@ -1,0 +1,2 @@
+:HL["/propozice-severejedna-next/_next/static/chunks/0t6n1va9luabk.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"kontakt","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"NBqo3tkIpj4l256-XHdS5"}

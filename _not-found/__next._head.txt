@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[71410,["/propozice-severejedna-next/_next/static/chunks/09c-l-pd-k9zx.js"],"ViewportBoundary"]
+3:I[71410,["/propozice-severejedna-next/_next/static/chunks/09c-l-pd-k9zx.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SEVERE JEDNA — Komerční nemovitosti Čestlice u D1, italská grupa Dalle Nogare"}],["$","meta","1",{"name":"description","content":"SEVERE JEDNA (IČO 60486848) — výstavba a pronájem komerčních, administrativních, skladových a výrobních prostor v Čestlicích u dálnice D1, exit 8. Součást italské skupiny Gruppo Dalle Nogare Geom. Sergio (Trento), 40+ let v nemovitostech a mramoru."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"NBqo3tkIpj4l256-XHdS5"}
